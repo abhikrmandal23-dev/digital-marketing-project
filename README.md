@@ -7,6 +7,11 @@ This project focuses on creating and setting up a Google Ads Search Campaign to 
 The main objective was to understand how Google Search Ads work, conduct keyword research, create relevant advertisements and reach potential students who are interested in learning digital marketing.
 
 I created the campaign from scratch using Google Ads and followed a structured approach to campaign setup, keyword selection and ad creation.
+## Project Documentation
+
+You can access the complete project documentation, campaign screenshots and supporting materials through the Google Drive link below.
+
+📂 **[View Complete Project Files on Google Drive](https://drive.google.com/drive/folders/12NRLxmGsYPLyXtp7xGj-RHDyj53yls1q)**
 
 ## Project Objectives
 
